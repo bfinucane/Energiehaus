@@ -1,0 +1,6 @@
+{
+  "name": "EnergieHaus",
+  "description": "A German homeowner energy efficiency simulation game featuring real KfW subsidies, Energieausweis ratings, thermal imaging, and 10-year renovation strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
